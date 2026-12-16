@@ -4,3 +4,7 @@ pycache/
 storage/temp_
 *.log
 .DS_Store
+.vercel
+node_modules/
+*.bak
+__pycache__/
