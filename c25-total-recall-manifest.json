@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/sovereign-architect",
+  "stack": [
+    ".md(2004)",
+    ".json(1051)",
+    ".py(16)",
+    ".pyc(14)"
+  ],
+  "what_it_does": "AI-powered planning system for complex, multi-agent workflows.",
+  "file_count": 3117,
+  "gh_pages_url": "https://faceprintpay.github.io/sovereign-architect/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/storage/artifacts/plan_52f7b763/52f7b763-01-001/52f7b763-01-001.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/storage/artifacts/plan_52f7b763/52f7b763-01-002/52f7b763-01-002.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/storage/artifacts/plan_52f7b763/52f7b763-01-003/52f7b763-01-003.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/storage/artifacts/plan_52f7b763/52f7b763-01-004/52f7b763-01-004.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/storage/artifacts/plan_52f7b763/52f7b763-01-005/52f7b763-01-005.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/storage/artifacts/plan_52f7b763/52f7b763-01-006/52f7b763-01-006.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/storage/artifacts/plan_52f7b763/52f7b763-01-007/52f7b763-01-007.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/storage/artifacts/plan_52f7b763/52f7b763-01-008/52f7b763-01-008.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-architect/storage/artifacts/plan_52f7b763/52f7b763-01-009/52f7b763-01-009.md"
+  ],
+  "synced_at": "2026-12-21T21:25:41.039764"
+}
